@@ -1,0 +1,140 @@
+body {
+  font-family: 'Playfair Display', serif;
+  background-image: url('https://d2bzx2vuetkzse.cloudfront.net/unshoppable_producs/0b7cf7b1-3a56-4644-87ea-56234d6595f6.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 3rem;
+}
+
+p {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+}
+
+#main-panel {
+  background-color: rgba(255, 255, 255, 0.85); /* semi-transparent so background shows */
+  backdrop-filter: blur(4px);
+  border-radius: 12px;
+}
+
+#play-btn {
+  background-color: #7a9e7e; /* sage green */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-family: 'Playfair Display', serif;
+}
+
+#pause-btn {
+  background-color: #c9a96e; /* warm gold */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-family: 'Playfair Display', serif;
+}
+
+#reset-btn {
+  background-color: #b56576; /* dusty rose */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 20px;
+  font-family: 'Playfair Display', serif;
+}
+
+#play-btn:hover { background-color: #5e7f62; }
+#pause-btn:hover { background-color: #a8843d; }
+#reset-btn:hover { background-color: #8f3f4e; }
+
+.song-btn {
+  background-color: #f9e4e4;
+  border: 1px solid #b56576;
+  color: #5a3040;
+  font-family: 'Playfair Display', serif;
+}
+
+.song-btn:hover, .song-btn.active {
+  background-color: #b56576;
+  color: white;
+}
+
+#note-dots {
+  justify-content: center;
+}
+
+.note-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.note-key-label {
+  font-size: 0.7rem;
+  font-family: monospace;
+  font-weight: bold;
+  color: #5a3040;
+}
+
+.note-dot {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #e8d5c4;
+  border: 2px solid #c9a96e;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.note-dot.lit {
+  background-color: #c9a96e;
+  transform: scale(1.15);
+}
+
+.note-dot.correct {
+  background-color: #7a9e7e;
+  transform: scale(1.15);
+}
+
+.note-dot.wrong {
+  background-color: #b56576;
+  transform: scale(1.05);
+}
+
+#keyboard-guide h6 {
+  font-weight: bold;
+  color: #5a3040;
+  margin-bottom: 0.5rem;
+}
+
+.key-chip {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-family: monospace;
+  background-color: #f9e4e4;
+  border: 1px solid #c9a96e;
+  color: #5a3040;
+}
+
+.key-chip.black-key {
+  background-color: #5a3040;
+  color: #f9e4e4;
+  border-color: #5a3040;
+}
+
+.key-chip.flat-key {
+  background-color: #c9a96e;
+  color: white;
+  border-color: #a8843d;
+}
